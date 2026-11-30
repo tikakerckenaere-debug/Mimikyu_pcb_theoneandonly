@@ -3,6 +3,9 @@ BT1,Battery holder,Velleman BH-001 for CR2032,1,1.95,1.95,Cotubex,https://www.co
 BAT1,Battery,CR2032 3 V lithium coin cell,1,2.10,2.10,Gotron Gent,https://www.gotron.be/,Bought in store
 "D1, D2",LED,Yellow 5 mm through-hole,2,0.12,0.24,Gotron Gent,https://www.gotron.be/,Bought in store
 "R1, R2",Resistor,220 Ω 1/4 W axial through-hole,2,0.15,0.30,Gotron Gent,https://www.gotron.be/,Bought in store
-PCB,Printed circuit board,"2-layer FR-4 1.6 mm, yellow, 1 oz copper, black silkscreen, lead-free HASL",1,18.98,18.98,JLCPCB,https://jlcpcb.com/,Price includes shipping; gerbers in gerbers.zip
+PCB,Printed circuit board (5 pcs),"2-layer FR-4 1.6 mm, 85 x 105.5 mm, yellow, 1 oz copper, lead-free HASL",1,8.44,8.44,JLCPCB,https://jlcpcb.com/,Quote 30 Nov 2026: $9.70 (~0.87 EUR/USD)
+SHIP-PCB,PCB shipping,"FedEx Express (DDP) to Belgium, 3-6 business days",1,19.65,19.65,JLCPCB,https://jlcpcb.com/,Quote 30 Nov 2026: $22.59; DDP = import fees paid at checkout
+VAT,Import VAT,21% Belgian VAT on PCB + shipping,1,5.90,5.90,JLCPCB (DDP),,Estimate; exact amount shown at checkout
+DUTY,EU customs duty,Temporary EU duty for parcels up to 150 EUR,1,3.00,3.00,JLCPCB (DDP),,Estimate; possible extra EU handling fee (2 EUR) and carrier fee at checkout
 SHIP,Shipping,Cotubex order shipping,1,6.99,6.99,Cotubex,https://www.cotubex.be/en/,Shipping for the battery holder
-,,,,TOTAL,30.56,,,
+,,,,TOTAL,48.57,,,Estimated; PCB import fees confirmed at JLCPCB checkout
