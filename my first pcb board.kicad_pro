@@ -526,7 +526,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "my first pcb board.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

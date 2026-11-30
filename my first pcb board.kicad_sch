@@ -709,16 +709,6 @@
 		)
 		(uuid "98ac430e-1594-4d35-aa7a-082d0e56d598")
 	)
-	(wire
-		(pts
-			(xy 109.22 62.23) (xy 109.22 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1d68dac-f4c5-434b-bdc4-541680e68dd8")
-	)
 	(symbol
 		(lib_id "Device:Battery")
 		(at 107.95 64.77 0)
