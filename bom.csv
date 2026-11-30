@@ -1,0 +1,8 @@
+Reference,Component,Specification,Quantity,Unit price (EUR),Total (EUR),Supplier,Link,Notes
+BT1,Battery holder,Velleman BH-001 for CR2032,1,1.95,1.95,Cotubex,https://www.cotubex.be/en/porte-piles-et-contacts/2959-battery-holder-for-lithium-cell-o-19mm-cr2032-5410329223960.html,
+BAT1,Battery,CR2032 3 V lithium coin cell,1,2.10,2.10,Gotron Gent,https://www.gotron.be/,Bought in store
+"D1, D2",LED,Yellow 5 mm through-hole,2,0.12,0.24,Gotron Gent,https://www.gotron.be/,Bought in store
+"R1, R2",Resistor,220 Ω 1/4 W axial through-hole,2,0.15,0.30,Gotron Gent,https://www.gotron.be/,Bought in store
+PCB,Printed circuit board,"2-layer FR-4 1.6 mm, yellow, 1 oz copper, black silkscreen, lead-free HASL",1,18.98,18.98,JLCPCB,https://jlcpcb.com/,Price includes shipping; gerbers in gerbers.zip
+SHIP,Shipping,Cotubex order shipping,1,6.99,6.99,Cotubex,https://www.cotubex.be/en/,Shipping for the battery holder
+,,,,TOTAL,30.56,,,
